@@ -1,0 +1,30 @@
+
+.jumbotron {
+  padding-top: 5rem;
+  background-color: #E8E8E8;
+}
+
+#Projects {
+  background-color: #E8E8E8;
+}
+h2 {
+  color: black;
+}
+.text {
+   background-color: #FFFFFF;
+   color: black;
+}
+.h2{
+  color: black;
+}
+.kirim{
+  background-color: #45260C;
+  color: white;
+}
+.footer{
+  background-color: #45260C;
+  color: white;
+}
+section{
+  padding-top: 4rem;
+  }
